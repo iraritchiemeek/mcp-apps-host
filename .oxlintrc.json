@@ -1,0 +1,13 @@
+{
+  "plugins": ["typescript", "import", "unicorn", "promise"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn",
+    "perf": "warn"
+  },
+  "rules": {
+    "no-unused-vars": "off",
+    "import/no-unassigned-import": "off"
+  },
+  "ignorePatterns": ["node_modules", ".next", "out", "build"]
+}
